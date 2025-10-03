@@ -20,15 +20,19 @@
       <p class="tap">Tap the button to send your birthday wish </p>
       <button class="btn" onclick="openForm()">Open Birthday Card</button>
     </div>
+
+
      <form id="wishForm"  class="hidden" action="https://formsubmit.co/chinedudavid20063@gmail.com" method="POST" target="_blank">
         <input type="hidden" name="_captcha" value="true">
+         <input type="hidden" name="_next" value=" https://chinedudavid03.github.io/Birthday-Card/index.html">  
+       
   
         <img src="me.jpg" class="pic-2">
       <input type="text" id="name" placeholder="Your Name" required>
       <input type="text" id="location" placeholder="Your Location" required>
       <textarea id="message" placeholder="Write your birthday message..." rows="4" required></textarea>
       <div style="margin-top:10px; display:flex; justify-content:space-between;">
-        <button type="submit" class="submit">Submit</button>
+        <button  class="submit">Submit</button>
         <button type="button" class="gift" onclick="toggleAccount()">Gifting 🎂🍗🥂</button>
       </div>
       <div id="accountBox" class="account-box hidden">
