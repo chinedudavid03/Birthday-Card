@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>It's My Birthday</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="heading">
+        <img src="hanging.png" alt="">
+    </div>
+  <div class="card" id="card">
+    <div id="welcome">
+        <img src="FI3A3560~4.jpg" id="me">
+      <h1>        <img src="ballons.png" id="ballon">
+ Happy Birthday David         <img src="ballons.png" id="ballon">
+</h1>
+      <h3>wishing Time </h3>
+      <p class="tap">Tap the button to send your birthday wish </p>
+      <button class="btn" onclick="openForm()">Open Birthday Card</button>
+    </div>
+     <form id="wishForm"  class="hidden" action="https://formsubmit.co/chinedudavid20063@gmail.com" method="POST" target="_blank">
+        <input type="hidden" name="_captcha" value="true">
+  
+        <img src="me.jpg" class="pic-2">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="text" id="location" placeholder="Your Location" required>
+      <textarea id="message" placeholder="Write your birthday message..." rows="4" required></textarea>
+      <div style="margin-top:10px; display:flex; justify-content:space-between;">
+        <button type="submit" class="submit">Submit</button>
+        <button type="button" class="gift" onclick="toggleAccount()">Gifting 🎂🍗🥂</button>
+      </div>
+      <div id="accountBox" class="account-box hidden">
+        <p><strong>💳 Account Details</strong></p>
+        <p>6327615957</p>
+        <p>Fidelity Bank</p>
+        <p>Chinedu David Chinweike</p>
+      </div>
+    </form>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
